@@ -1,8 +1,8 @@
 [Week 3(Oct.10,2016 Oct.16,2016)](week_3)
 
-[Week 4(Oct.17,2016 Oct.23,2016)](Fall-Term/week_4)
+[Week 4(Oct.17,2016 Oct.23,2016)](week_4)
 
-[Week 5(Oct.24,2016 Oct.30,2016)](Fall-Term/week_5)
+[Week 5(Oct.24,2016 Oct.30,2016)](Fall Term/week_5)
 
 [Week 6(Oct.31,2016 Nov.6,2016)](Fall-Term/week_6)
 
