@@ -3,4 +3,8 @@
 ****Click Sidebar of the right side to choose where you want to go!****
 
  Fall Term
+
+ Winter Term
+
+ Spring Term
  
