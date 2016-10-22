@@ -1,6 +1,24 @@
 Week 3 (Oct.10,2016 Oct.16,2016)
 
-[Week 3](Fall-Term/week_3)
+[Week 3(Oct.10,2016 Oct.16,2016)](Fall-Term/week_3)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Welcome to the VISACommunicationTool-GROUP64 wiki!
 
 This is Group64'S Capstone @OSU.
