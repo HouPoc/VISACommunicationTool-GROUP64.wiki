@@ -1,19 +1,19 @@
-[Week 1](week_1)
+[Week 1](week_1W)
 
-[Week 2](week_2)
+[Week 2](week_2W)
 
-[Week 3](week_3)
+[Week 3](week_3W)
 
-[Week 4](week_4)
+[Week 4](week_4W)
 
-[Week 5](week_5)
+[Week 5](week_5W)
 
-[Week 6](week_6)
+[Week 6](week_6W)
 
-[Week 7](week_7)
+[Week 7](week_7W)
 
-[Week 8](week_8)
+[Week 8](week_8W)
 
-[Week 9](week_9)
+[Week 9](week_9W)
 
-[Week 10](week_10)
+[Week 10](week_10W)
