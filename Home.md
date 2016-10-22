@@ -1,4 +1,4 @@
- Communication Tool-GROUP 64.****
+ Communication Tool-GROUP 64
 
 
  [Fall Term](https://github.com/HouPoc/VISACommunicationTool-GROUP64/wiki/Fall%20Term)
