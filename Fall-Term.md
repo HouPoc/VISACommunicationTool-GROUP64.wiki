@@ -1,18 +1,18 @@
-[Week 3(Oct.10,2016 Oct.16,2016)](week_3)
+[Week 3(Oct.10,2016 Oct.16,2016)](week_3F)
 
-[Week 4(Oct.17,2016 Oct.23,2016)](week_4)
+[Week 4(Oct.17,2016 Oct.23,2016)](week_4F)
 
-[Week 5(Oct.24,2016 Oct.30,2016)](week_5)
+[Week 5(Oct.24,2016 Oct.30,2016)](week_5F)
 
-[Week 6(Oct.31,2016 Nov.6,2016)](week_6)
+[Week 6(Oct.31,2016 Nov.6,2016)](week_6F)
 
-[Week 7(Nov.7,2016 Nov.13,2016)](week_7)
+[Week 7(Nov.7,2016 Nov.13,2016)](week_7F)
 
-[Week 8(Nov.14,2016 Nov.20,2016)](week_8)
+[Week 8(Nov.14,2016 Nov.20,2016)](week_8F)
 
-[Week 9(Nov.21,2016 Nov.27,2016)](week_9)
+[Week 9(Nov.21,2016 Nov.27,2016)](week_9F)
 
-[Week 10(Nov.28,2016 Dec.4,2016)](week_10)
+[Week 10(Nov.28,2016 Dec.4,2016)](week_10F)
 
 
 
