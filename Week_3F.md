@@ -10,3 +10,6 @@ Next Week: Add necessary reference into the repo.
 Problem: Time Conflicts among teammates.
 
 ### Lucien Armand Tamdja Tamno:
++ First encounter with the client over google hangout to talk about the project
++ secondarily, Elaboration over the problem statement by typically writing it out.
++ submission of the document for the client signature.
