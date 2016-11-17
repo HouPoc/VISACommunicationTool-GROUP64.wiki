@@ -10,7 +10,7 @@
 
 [Week 8(Nov.14,2016 Nov.20,2016)](week_8F)
 
-[Week 8 Meeting(Nov.17,2016)](Meeting 11.17,16)
+[Week 8 Meeting(Nov.17,2016)](Meeting 11.17,2016)
 
 [Week 9(Nov.21,2016 Nov.27,2016)](week_9F)
 
