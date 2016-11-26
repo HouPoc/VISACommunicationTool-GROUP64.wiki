@@ -1,1 +1,2 @@
-Coming soon...
+###Chenliang Wang
+As the holiday of Thanksgiving day, we have a shorter week. We submitted the final version of requirement document with sign and we will begin to do the design document. I also talk with professor about my tech review parts and revise it. For the next week, we will combine the design document together of our separate parts. 
