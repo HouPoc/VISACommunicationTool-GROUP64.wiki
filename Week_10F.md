@@ -1,2 +1,3 @@
 ###Wenbo Hou
+
      In this week, I finished designs of requirements assigned to me. Also, I communicated with Nels and Kristen for several times to figure out the actual format of the design document. Unfortunately, our design document is still not done yet. Therefore, we cannot get signed by our clients in this week. In next week, I will finish the progress report and contact with our clients to talk about the design document. 
