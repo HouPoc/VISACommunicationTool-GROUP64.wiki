@@ -1,1 +1,2 @@
-Coming soon...
+##Wenbo Hou##
+In this week, we met with our new TA on Wednesday and talked about the future plan. We were suggested to start writing codes and report progress every two weeks. In next week, we would hold a discussion to talk about details about our program and start coding.
