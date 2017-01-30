@@ -1,1 +1,2 @@
-Coming soon...
+##Wenbo Hou##
+In the third week, we decided the python GUI package for this project. I already started coding. Currently, I cam working on the code autocomplete. Specifically, I can retrieve user input from entry line and put results back. The next step is to finish the searching algorithm.  
