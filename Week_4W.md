@@ -5,3 +5,6 @@ This week 4 is the stands for the continuation of the implementation and during 
 ##Wenbo Hou##
 Coding progress: at least 20% of my parts was done.
 Notebook? Need to figure out this.
+
+##Chenliang Wang##
+This week is continue coding process. Research sources online try the functions of project. Next week I will make the GUI better and complete the functions. 
