@@ -1,1 +1,2 @@
-Coming soon...
+##Wenbo Hou##
+In this week,  I reconstructed codes and implemented a new solution on my part. After that, I functionalised code blocks and provided an API for Graphical User Interface. I am also trying to make tooltip functionality for completed commands as the client expected.
