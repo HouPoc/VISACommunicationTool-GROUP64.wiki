@@ -1,1 +1,2 @@
-Coming soon...
+## Lucien Tamno`Activity`
+Milestone week, which is made up with the talk we had with our client, and the opportunity to go over of what has been accomplished ever since. the videoconferencing was the opened session to listen the client clearly and in details explain and expose what  his expecting from us as a group. In the meantime, each member  talked about his module,presented the next step to be implemented.
