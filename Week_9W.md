@@ -5,3 +5,6 @@ In this week, we held a video conference with our clients. I specified three req
    1. Who should provide Programmer Manual?
    2. Where to show doc for the completed command?
    3. The Performing Method of Querying Tool
+
+## Chenliang Wang
+This is week 9. In this week, we have a meeting with clients. I ask question for the GUI. I got some idea for the navigation bar. In next week, I will continues work on the coding and combine with group member. We also plan make a meeting on final week for the report.
