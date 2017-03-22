@@ -1,1 +1,2 @@
-Coming soon...
+## Chenliang Wang
+This is week 10. I continues coding. We done the poster on Friday and find a time will do the presentation next week. In next week, we will meeting in order to done the presentation. Also, we will combine the code together. Next term, we will finish the test and other tasks. 
