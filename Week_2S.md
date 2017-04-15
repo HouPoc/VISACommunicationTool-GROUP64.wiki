@@ -1,1 +1,2 @@
-Coming soon...
+## Chenliang Wang
+In this week, we meet with TA talk about the situation that only two member in our group. We will reassign our tasks in order to finish our project on time. We submit the list of what we need for the expo to TA. Also, we change the poster after Kirsten give some feedback and submit next week. For the problem, we have limit time that need to finish the another people's task who already fired. We probably meeting with clients for some solutions. In the next week, we will show the poster what we fixed to clients get some other feedback, continues for our project, and meeting weekly as normal.
