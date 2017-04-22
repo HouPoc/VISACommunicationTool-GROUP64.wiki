@@ -1,1 +1,3 @@
-Coming soon...
+**Wenbo Hou**
+
+In this week, we first went to Kristen's office to get feedback about our poster with another group. According to them, we share put more detail into the poster. Also, we could make a comparison between the old software and new software. Besides the poster, we also need to test our code about the communication part, which is critical. In next week, we will revise our poster and send it to our client and then work on the communication part.     
