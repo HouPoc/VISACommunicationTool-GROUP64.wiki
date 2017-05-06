@@ -1,1 +1,2 @@
-Coming soon...
+## Wenbo Hou
+In this week, we reviewed the project requirements and worked this command displacement and File I/O. There was no any critical problem to solve. We also finished the wired assignment. In next week, we plan to finish the File I/O and the midterm report
