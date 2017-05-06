@@ -1,2 +1,5 @@
 ## Wenbo Hou
 In this week, we reviewed the project requirements and worked this command displacement and File I/O. There was no any critical problem to solve. We also finished the wired assignment. In next week, we plan to finish the File I/O and the midterm report
+
+## Chenliang Wang
+In this week, we need to frozen the code on Monday, and submit the poster to the SMS. During the last weekend, I still try to coding in order to add some functions or make the software better as I can. The problem is I try to add some more function to the project but I failure. It always have bugs until the due day. As special situation for our group, we will still try to do something if we have time before the Expo. Also, we finished the wired assignment. In the next week, we will prepare for the midterm report and add something if we can. 
