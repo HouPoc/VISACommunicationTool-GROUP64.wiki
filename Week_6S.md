@@ -1,1 +1,2 @@
-Coming soon...
+## Wenbo Hou
+In this week, we finished the basic communication requirements: sending instructions to the instrument and querying information from the instrument. We also started to writing the progress report at this Wednesday. We planned to finish the progress report and the presentation before this Sunday. In next week, we will continue working on the communication interface and accomplish requirements as much as we can.  
