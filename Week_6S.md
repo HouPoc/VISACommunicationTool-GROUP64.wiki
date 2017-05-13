@@ -1,2 +1,5 @@
 ## Wenbo Hou
 In this week, we finished the basic communication requirements: sending instructions to the instrument and querying information from the instrument. We also started to writing the progress report at this Wednesday. We planned to finish the progress report and the presentation before this Sunday. In next week, we will continue working on the communication interface and accomplish requirements as much as we can.  
+
+## Chenliang Wang
+This Monday, we meeting with TA talk about the last few things before Expo, we also discuss about the devices. We begin the report writing in this week, and do the presentation and demo on Sunday. For the project self, we planed to do the IP connection and history check. For next week, we will submit the report on Monday, do the little bit update of the project and show on the Expo. 
