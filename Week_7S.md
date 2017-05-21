@@ -1,2 +1,4 @@
 ## Chenliang Wang
 This Monday, we submit the midterm report and presentation of project demo. From Tuesday to Thursday, we do the last coding and debug before the Expo. Friday, we do the Expo of project. For the next week, we will meeting with TA as normally and probably meeting with our clients. Also, some writing assignment will be next Friday. We will make a plan for next few week after we meet with TA next week. 
+## Wenbo You
+The primary task for this week is engineer expo. We first submitted the midterm report. Then, we integrated new new version of our software, and tested it. We contacted with the support manager to prepare the oscilloscope needed in expo. At Friday, we successfully survived through expo. In next week, we will contact with our client to discuss more requirements.
