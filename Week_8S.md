@@ -1,3 +1,4 @@
+## Chenliang Wang:
 This is the last blog of our project. For this 3 terms project, I really learn a lot of things. If I was to redo the project from Fall term, I will have something change as I learn from this project. 
 * Make a detailed plan of how the project going on.
 * Create a list of the project more detail about what’s already done, what need to do now, and what need to do future.
