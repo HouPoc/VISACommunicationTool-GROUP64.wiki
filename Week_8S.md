@@ -1,14 +1,14 @@
 ### Chenliang Wang:
 This is the last blog of our project. For this 3 terms project, I really learn a lot of things. If I was to redo the project from Fall term, I will have something change as I learn from this project. 
-* Make a detailed plan of how the project going on.
-* Create a list of the project more detail about what’s already done, what need to do now, and what need to do future.
-* The group meets at least once per week to make sure everyone and everything are good.
+* Make a **detailed plan** of how the project going on.
+* Create a list of the project **more detail** about what’s already done, what need to do now, and what need to do future.
+* The group meets **at least once per week** to make sure everyone and everything are good.
 * Give him a warning and tell to the instructor as early as possible if someone not work well.
 * Try to coding early without begin in the Winter term.
 * Do not choice all the hard courses with a final project course at the same time.
 * Get help from the TA if have problem as early as possible.
 * Try to do anything early if possible.
-* Improve the English as well, such as the writing assignment. 
+* Improve the English as well, such as on the writing assignment. 
 
 From this whole project, the biggest skill I learned is how to do a whole project with a group. The process of doing a project is understanding, designing, researching, coding, testing and etc. How to do each part and what problem could happen in the each of the parts. The above list of what I will tell me if I redo the project is also what I learn and what I will pay attention in the future job. 
 
